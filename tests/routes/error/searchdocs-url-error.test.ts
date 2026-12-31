@@ -16,7 +16,7 @@ Deno.test({
       .send()
       .expect(500);
 
-    assert(response.body.error.includes('client error (Connect)'));
+    assert(response.body.error.includes('fetch failed'));
 
     // teardown
     Deno.env.set('APP_URL', 'https://raw.githubusercontent.com/petruki/skimming/master/');

@@ -1,4 +1,4 @@
-FROM denoland/deno:2.8.1
+FROM denoland/deno:2.9.10
 
 # Install tools
 RUN apt-get update && \
