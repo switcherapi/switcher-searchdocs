@@ -1,4 +1,4 @@
-FROM denoland/deno:alpine-2.8.1
+FROM denoland/deno:alpine-2.9.10
 
 ENV APP_HOME=/home/app
 WORKDIR $APP_HOME
